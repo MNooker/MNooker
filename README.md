@@ -1,43 +1,13 @@
-<div align="center">
+# José Sebastián · Nook3r
 
-# &lt;\NooKer&gt;
+Desarrollo software para tareas que se repiten todos los días: cobrar, organizar inventario y aprender con proyectos prácticos. Trabajo desde Chihuahua, México, y me enfoco en que cada sistema sea claro para quien lo usa y fácil de mantener.
 
-**José Sebastián · Desarrollador full stack**
-Chihuahua, México
+## Proyectos
 
-[Portafolio](https://mnooker.github.io) · [Notion](https://nooker.notion.site) · [Correo](mailto:nooker106@gmail.com)
+- **[El Horno](https://github.com/MNooker/El-Horno)** · Pedidos, caja, administración y reparto para una panadería. El servidor usa Python y SQLite. La [demo](https://mnooker.github.io/El-Horno/) permite recorrer los cuatro módulos con datos de ejemplo, sin registrar pedidos ni cobros.
+- **[Daya Clothing](https://github.com/MNooker/Dayas)** · Tienda y panel para gestionar inventario, ventas, apartados y abonos. La [vista de revisión](https://mnooker.github.io/Dayas/gestion/?revision=1) muestra la gestión con datos ficticios.
+- **HUBHalcón** · Plataforma educativa en desarrollo para la Universidad Tecnológica de Paquimé. Estoy ampliando los laboratorios guiados a distintas carreras. El prototipo es privado.
 
-</div>
+**Herramientas:** Python y SQLite para aplicaciones locales; C# / .NET, PostgreSQL y Supabase para datos y servicios; TypeScript, React y CSS para interfaces web.
 
----
-
-## 👋 Hola
-
-Construyo software que se usa todos los días: sistemas de punto de venta, plataformas web y herramientas a medida. Me importa que sea claro, accesible y fácil de operar desde el primer minuto, y que por dentro sea simple y esté probado.
-
-- 🎓 T.S.U. en Sistemas y Entornos Virtuales
-- 🐧 Trabajo en Linux (Archcraft y CachyOS), con un entorno muy personalizado
-- 💼 Disponible para freelance y trabajo remoto
-
-## 🛠️ Stack
-
-| Área | Herramientas |
-|---|---|
-| Backend | Python · C# / .NET · SQLite · Supabase |
-| Frontend | HTML y CSS modernos · JavaScript · accesibilidad · diseño de interfaces |
-| Escritorio | WPF · sistemas POS e inventarios |
-| Entorno | Linux (Arch) · bspwm · Polybar · Git |
-
-## 🚀 Proyectos
-
-- **El Horno**: tienda, caja, administración y reparto para una panadería. Python + SQLite sin dependencias, vistas separadas por rol, dinero con precisión decimal y pruebas automáticas.
-- **HUBHalcón**: plataforma educativa para UTPaquimé, con sistema de diseño propio y prototipo de 192 pantallas.
-- **Sistema de gestión y POS**: aplicación de escritorio en C# / WPF para inventario y ventas.
-- **Lolo**: sitio con panel de administración para un restaurante de mariscos en Ascensión, Chihuahua.
-- **Cúmulo Inmobiliario** y **Daya Clothing**: interfaces web para negocios locales.
-
-Muchos de estos repositorios son privados por trabajo con clientes; escríbeme y te muestro cómo funcionan.
-
-## 📫 Contacto
-
-¿Tienes algo en mente? Escríbeme a **nooker106@gmail.com**.
+**Contacto:** [nooker106@gmail.com](mailto:nooker106@gmail.com)
