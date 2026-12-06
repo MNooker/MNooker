@@ -1,112 +1,43 @@
 <div align="center">
 
-<h1 style="border-bottom: none; margin-bottom: 0;">José Sebastián (Nooker)</h1>
-<p style="font-family: monospace; letter-spacing: 1px; color: #888;">T.S.U. Full Stack Developer | AI/ML Engineer | Cybersecurity</p>
+# &lt;\NooKer&gt;
 
-<br>
+**José Sebastián · Desarrollador full stack**
+Chihuahua, México
 
-<p>
-  <a href="https://nooker.notion.site" style="text-decoration: none; margin: 0 10px;">
-    <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/layout.svg" width="16" style="vertical-align: middle; margin-right: 4px;"/>
-    <b>Portfolio</b>
-  </a>
-  <span style="color: #888;">|</span>
-  <a href="https://drive.google.com/file/d/YOUR_CV_ID/view" style="text-decoration: none; margin: 0 10px;">
-    <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/file-text.svg" width="16" style="vertical-align: middle; margin-right: 4px;"/>
-    <b>Resume</b>
-  </a>
-  <span style="color: #888;">|</span>
-  <a href="https://linkedin.com/in/JoseSebastian" style="text-decoration: none; margin: 0 10px;">
-    <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/linkedin.svg" width="16" style="vertical-align: middle; margin-right: 4px;"/>
-    <b>LinkedIn</b>
-  </a>
-  <span style="color: #888;">|</span>
-  <a href="mailto:nooker106@gmail.com" style="text-decoration: none; margin: 0 10px;">
-    <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/mail.svg" width="16" style="vertical-align: middle; margin-right: 4px;"/>
-    <b>Contact</b>
-  </a>
-</p>
+[Portafolio](https://mnooker.github.io) · [Notion](https://nooker.notion.site) · [Correo](mailto:nooker106@gmail.com)
 
 </div>
 
-<br>
+---
 
-## <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/user.svg" width="22" style="vertical-align: middle;"/> Acerca de mí
+## 👋 Hola
 
-Senior Full Stack Developer & AI/ML Engineer ubicado en Chihuahua, México (GMT-7). Con más de 5 años de experiencia diseñando arquitecturas escalables, soluciones de inteligencia artificial y entornos seguros. 
+Construyo software que se usa todos los días: sistemas de punto de venta, plataformas web y herramientas a medida. Me importa que sea claro, accesible y fácil de operar desde el primer minuto, y que por dentro sea simple y esté probado.
 
-Me apasiona transformar ecosistemas de datos complejos en herramientas de negocio eficientes, aplicando siempre el principio de **menos es más**: código limpio, arquitecturas sólidas e interfaces minimalistas.
+- 🎓 T.S.U. en Sistemas y Entornos Virtuales
+- 🐧 Trabajo en Linux (Archcraft y CachyOS), con un entorno muy personalizado
+- 💼 Disponible para freelance y trabajo remoto
 
-* **Educación:** T.S.U. en Sistemas y Entornos Virtuales.
-* **Enfoque:** Arquitectura de Software, Modelos ML, Redes (Cisco CCNA) y Ciberseguridad.
-* **Disponibilidad:** Remoto, Presencial (abierto a reubicación) o Freelance.
+## 🛠️ Stack
 
-<br>
+| Área | Herramientas |
+|---|---|
+| Backend | Python · C# / .NET · SQLite · Supabase |
+| Frontend | HTML y CSS modernos · JavaScript · accesibilidad · diseño de interfaces |
+| Escritorio | WPF · sistemas POS e inventarios |
+| Entorno | Linux (Arch) · bspwm · Polybar · Git |
 
-## <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/layers.svg" width="22" style="vertical-align: middle;"/> Stack Tecnológico
+## 🚀 Proyectos
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <b>🖥️ Backend & Systems</b><br><br>
-      • C# / .NET<br>
-      • Rust<br>
-      • Python<br>
-      • Node.js
-    </td>
-    <td width="25%" valign="top">
-      <b>🎨 Frontend & UI</b><br><br>
-      • TypeScript<br>
-      • React / Next.js<br>
-      • PySide6<br>
-      • TailwindCSS
-    </td>
-    <td width="25%" valign="top">
-      <b>🤖 AI & Data</b><br><br>
-      • TensorFlow / PyTorch<br>
-      • OpenAI API / MCP<br>
-      • Pandas / Numpy<br>
-      • Jupyter
-    </td>
-    <td width="25%" valign="top">
-      <b>🗄️ Infra & Cloud</b><br><br>
-      • PostgreSQL / MySQL<br>
-      • Docker<br>
-      • AWS<br>
-      • Linux (Arch/Hyprland)
-    </td>
-  </tr>
-</table>
+- **El Horno**: tienda, caja, administración y reparto para una panadería. Python + SQLite sin dependencias, vistas separadas por rol, dinero con precisión decimal y pruebas automáticas.
+- **HUBHalcón**: plataforma educativa para UTPaquimé, con sistema de diseño propio y prototipo de 192 pantallas.
+- **Sistema de gestión y POS**: aplicación de escritorio en C# / WPF para inventario y ventas.
+- **Lolo**: sitio con panel de administración para un restaurante de mariscos en Ascensión, Chihuahua.
+- **Cúmulo Inmobiliario** y **Daya Clothing**: interfaces web para negocios locales.
 
-<br>
+Muchos de estos repositorios son privados por trabajo con clientes; escríbeme y te muestro cómo funcionan.
 
-## <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/folder.svg" width="22" style="vertical-align: middle;"/> Proyectos Destacados
+## 📫 Contacto
 
-* **[Dashboard Analítico impulsado por IA](#)** Visualización de datos en tiempo real con insights de machine learning para inteligencia de negocios. 
-  *(Python, TensorFlow, React)*
-
-* **[Plataforma E-Commerce Full Stack](#)** Arquitectura escalable de microservicios con integración de pagos avanzada. 
-  *(Next.js, Node, PostgreSQL)*
-
-* **[Automatización de Data Pipelines (ETL)](#)** Procesamiento de más de 1M de registros diarios con monitoreo en tiempo real. 
-  *(Python, Docker)*
-
-* **[Gestor de Infraestructura de Red](#)** Configuración y monitoreo de redes automatizado para entornos empresariales. 
-  *(Go, Cisco)*
-
-<br>
-
-## <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/activity.svg" width="22" style="vertical-align: middle;"/> Actividad
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MNooker&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&include_all_commits=true&count_private=true" alt="GitHub Stats" style="margin: 8px;"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MNooker&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" style="margin: 8px;"/>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+¿Tienes algo en mente? Escríbeme a **nooker106@gmail.com**.
